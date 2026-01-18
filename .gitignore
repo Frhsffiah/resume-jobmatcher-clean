@@ -1,0 +1,13 @@
+# Ignore datasets & models
+model/
+data/
+*.pkl
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env/
